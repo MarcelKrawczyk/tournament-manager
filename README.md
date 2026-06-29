@@ -55,7 +55,7 @@ The model is a deliberate showcase of UML/OOP constructs: class extents with per
 
 - **Java 17+** (uses switch expressions; developed and tested on JDK 21)
 - **Swing** for the GUI
-- No build tool, no runtime dependencies — plain `.java` sources
+- No build tool, no runtime dependencies - plain `.java` sources
 
 ## Build & run
 
